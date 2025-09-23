@@ -37,4 +37,16 @@
 - **Backend:** Java 17, Spring Boot 3.x
 - **Frontend:** React.js, Chart.js
 - **Database:** TBD (미정)
-- **External APIs
+- **External APIs:** FRED API, METALS-API, Naver Search API
+- **Collaboration:** Git, GitHub, Discord
+
+<br/>
+
+### 👥 우리 팀 (Our Team)
+
+| 역할 | 이름 | GitHub |
+| :--- | :--- | :--- |
+| **책임개발자** | 최승희 | `@github-id` |
+| **공동개발자** | 김서희 | `@github-id` |
+| **공동개발자** | 문해찬 | `@haechanmoon` |
+| **공동개발자** | 안제홍 | `@github-id` |
